@@ -29,7 +29,7 @@ Older practice folders from my first attempt are kept as they are:
 - [x] 05 - Data Types
 - [x] 06 - Numbers
 - [x] 07 - Casting
-- [ ] 08 - Strings
+- [x] 08 - Strings
 - [ ] 09 - Booleans
 - [ ] 10 - Operators
 
