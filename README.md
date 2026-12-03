@@ -30,7 +30,7 @@ Older practice folders from my first attempt are kept as they are:
 - [x] 06 - Numbers
 - [x] 07 - Casting
 - [x] 08 - Strings
-- [ ] 09 - Booleans
+- [x] 09 - Booleans
 - [ ] 10 - Operators
 
 ### Data Collections
