@@ -34,7 +34,7 @@ Older practice folders from my first attempt are kept as they are:
 - [x] 10 - Operators
 
 ### Data Collections
-- [ ] 11 - Lists
+- [x] 11 - Lists
 - [ ] 12 - Tuples
 - [ ] 13 - Sets
 - [ ] 14 - Dictionaries
