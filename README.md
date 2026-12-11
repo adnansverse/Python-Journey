@@ -37,7 +37,7 @@ Older practice folders from my first attempt are kept as they are:
 - [x] 11 - Lists
 - [x] 12 - Tuples
 - [x] 13 - Sets
-- [ ] 14 - Dictionaries
+- [x] 14 - Dictionaries
 
 ### Control Flow & Functions
 - [ ] 15 - If ... Else
