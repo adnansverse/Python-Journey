@@ -40,7 +40,7 @@ Older practice folders from my first attempt are kept as they are:
 - [x] 14 - Dictionaries
 
 ### Control Flow & Functions
-- [ ] 15 - If ... Else
+- [x] 15 - If ... Else
 - [ ] 16 - While Loops
 - [ ] 17 - For Loops
 - [ ] 18 - Functions
