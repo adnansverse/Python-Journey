@@ -42,7 +42,7 @@ Older practice folders from my first attempt are kept as they are:
 ### Control Flow & Functions
 - [x] 15 - If ... Else
 - [x] 16 - While Loops
-- [ ] 17 - For Loops
+- [x] 17 - For Loops
 - [ ] 18 - Functions
 - [ ] 19 - Lambda
 
