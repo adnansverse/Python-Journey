@@ -43,7 +43,7 @@ Older practice folders from my first attempt are kept as they are:
 - [x] 15 - If ... Else
 - [x] 16 - While Loops
 - [x] 17 - For Loops
-- [ ] 18 - Functions
+- [x] 18 - Functions
 - [ ] 19 - Lambda
 
 ### Object-Oriented Python
