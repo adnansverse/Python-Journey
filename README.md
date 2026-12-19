@@ -44,7 +44,7 @@ Older practice folders from my first attempt are kept as they are:
 - [x] 16 - While Loops
 - [x] 17 - For Loops
 - [x] 18 - Functions
-- [ ] 19 - Lambda
+- [x] 19 - Lambda
 
 ### Object-Oriented Python
 - [ ] 20 - Classes & Objects
