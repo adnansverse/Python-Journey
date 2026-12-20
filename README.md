@@ -47,7 +47,7 @@ Older practice folders from my first attempt are kept as they are:
 - [x] 19 - Lambda
 
 ### Object-Oriented Python
-- [ ] 20 - Classes & Objects
+- [x] 20 - Classes & Objects
 - [ ] 21 - Inheritance
 - [ ] 22 - Iterators
 - [ ] 23 - Polymorphism
