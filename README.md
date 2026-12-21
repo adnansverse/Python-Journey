@@ -48,7 +48,7 @@ Older practice folders from my first attempt are kept as they are:
 
 ### Object-Oriented Python
 - [x] 20 - Classes & Objects
-- [ ] 21 - Inheritance
+- [x] 21 - Inheritance
 - [ ] 22 - Iterators
 - [ ] 23 - Polymorphism
 - [ ] 24 - Scope
