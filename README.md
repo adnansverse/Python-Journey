@@ -50,7 +50,7 @@ Older practice folders from my first attempt are kept as they are:
 - [x] 20 - Classes & Objects
 - [x] 21 - Inheritance
 - [x] 22 - Iterators
-- [ ] 23 - Polymorphism
+- [x] 23 - Polymorphism
 - [ ] 24 - Scope
 
 ### Working With Real Code
