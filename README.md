@@ -51,7 +51,7 @@ Older practice folders from my first attempt are kept as they are:
 - [x] 21 - Inheritance
 - [x] 22 - Iterators
 - [x] 23 - Polymorphism
-- [ ] 24 - Scope
+- [x] 24 - Scope
 
 ### Working With Real Code
 - [ ] 25 - Modules
