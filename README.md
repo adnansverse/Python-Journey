@@ -54,7 +54,7 @@ Older practice folders from my first attempt are kept as they are:
 - [x] 24 - Scope
 
 ### Working With Real Code
-- [ ] 25 - Modules
+- [x] 25 - Modules
 - [ ] 26 - Dates
 - [ ] 27 - Math
 - [ ] 28 - JSON
