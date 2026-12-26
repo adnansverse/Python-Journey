@@ -55,7 +55,7 @@ Older practice folders from my first attempt are kept as they are:
 
 ### Working With Real Code
 - [x] 25 - Modules
-- [ ] 26 - Dates
+- [x] 26 - Dates
 - [ ] 27 - Math
 - [ ] 28 - JSON
 - [ ] 29 - RegEx
